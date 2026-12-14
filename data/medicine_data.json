@@ -1,0 +1,193 @@
+[
+{
+    "Paracetamol": {
+        "purpose": {
+            "en": "Used to reduce fever and relieve pain.",
+            "hi": "बुखार कम करने और दर्द से राहत के लिए उपयोग किया जाता है।",
+            "te": "జ్వరాన్ని తగ్గించడానికి మరియు నొప్పిని ఉపశమించడానికి ఉపయోగిస్తారు."
+        },
+        "dose": {
+            "en": "500mg for adults, 250mg for children.",
+            "hi": "वयस्कों के लिए 500mg, बच्चों के लिए 250mg।",
+            "te": "వయోజనులకు 500mg, పిల్లలకు 250mg."
+        },
+        "age_group": {
+            "en": "Adult & Children",
+            "hi": "वयस्क और बच्चे",
+            "te": "వయోజనులు మరియు పిల్లలు"
+        },
+        "consumption_time": {
+            "en": "Morning and Night after food.",
+            "hi": "भोजन के बाद सुबह और रात में।",
+            "te": "ఆహారం తిన్న తర్వాత ఉదయం మరియు రాత్రి."
+        },
+        "frequency": {
+            "en": "2 times a day",
+            "hi": "दिन में 2 बार",
+            "te": "రోజుకు 2 సార్లు"
+        }
+    },
+    "Amoxicillin": {
+        "purpose": {
+            "en": "Antibiotic used for bacterial infections.",
+            "hi": "बैक्टीरियल संक्रमणों के लिए एंटीबायोटिक।",
+            "te": "బాక్టీరియా సంక్రమణలకు ఉపయోగించే యాంటీబయోటిక్."
+        },
+        "dose": {
+            "en": "250mg-500mg based on doctor's advice.",
+            "hi": "डॉक्टर की सलाह के अनुसार 250mg-500mg।",
+            "te": "డాక్టర్ సూచన ప్రకారం 250mg-500mg."
+        },
+        "age_group": {
+            "en": "Adult & Children",
+            "hi": "वयस्क और बच्चे",
+            "te": "వయోజనులు మరియు పిల్లలు"
+        },
+        "consumption_time": {
+            "en": "Morning and Evening after food.",
+            "hi": "भोजन के बाद सुबह और शाम में।",
+            "te": "ఆహారం తిన్న తర్వాత ఉదయం మరియు సాయంత్రం."
+        },
+        "frequency": {
+            "en": "2 times a day",
+            "hi": "दिन में 2 बार",
+            "te": "రోజుకు 2 సార్లు"
+        }
+    },
+    "Ibuprofen": {
+        "purpose": {
+            "en": "Used to relieve pain, inflammation, and fever.",
+            "hi": "दर्द, सूजन और बुखार से राहत के लिए उपयोग किया जाता है।",
+            "te": "నొప్పి, వాపు మరియు జ్వరాన్ని ఉపశమించడానికి ఉపయోగిస్తారు."
+        },
+        "dose": {
+            "en": "400mg for adults, 200mg for children.",
+            "hi": "वयस्कों के लिए 400mg, बच्चों के लिए 200mg।",
+            "te": "వయోజనులకు 400mg, పిల్లలకు 200mg."
+        },
+        "age_group": {
+            "en": "Adult & Children",
+            "hi": "वयस्क और बच्चे",
+            "te": "వయోజనులు మరియు పిల్లలు"
+        },
+        "consumption_time": {
+            "en": "After meals.",
+            "hi": "भोजन के बाद।",
+            "te": "ఆహారం తిన్న తర్వాత."
+        },
+        "frequency": {
+            "en": "2-3 times a day",
+            "hi": "दिन में 2-3 बार",
+            "te": "రోజుకు 2-3 సార్లు"
+        }
+    },
+    "Cetirizine Hydrochloride": {
+        "purpose": {
+            "en": "Used to relieve allergy symptoms like runny nose and sneezing.",
+            "hi": "एलर्जी के लक्षणों से राहत के लिए उपयोग किया जाता है जैसे बहती नाक और छींक।",
+            "te": "అలర్జీ లక్షణాల నుండి ఉపశమనం కోసం ఉపయోగిస్తారు, ఉదాహరణకు ముక్కు కారటం మరియు తుమ్ములు."
+        },
+        "dose": {
+            "en": "10mg for adults, 5mg for children.",
+            "hi": "वयस्कों के लिए 10mg, बच्चों के लिए 5mg।",
+            "te": "వయోజనులకు 10mg, పిల్లలకు 5mg."
+        },
+        "age_group": {
+            "en": "Adult & Children",
+            "hi": "वयस्क और बच्चे",
+            "te": "వయోజనులు మరియు పిల్లలు"
+        },
+        "consumption_time": {
+            "en": "At night before bed.",
+            "hi": "रात में सोने से पहले।",
+            "te": "రాత్రి పడుకోబోయే ముందు."
+        },
+        "frequency": {
+            "en": "Once a day",
+            "hi": "दिन में एक बार",
+            "te": "రోజుకు ఒకసారి"
+        }
+    },
+    "Dolo 650": {
+        "purpose": {
+            "en": "Used for fever and mild to moderate pain relief.",
+            "hi": "बुखार और हल्के से मध्यम दर्द से राहत के लिए उपयोग किया जाता है।",
+            "te": "జ్వరానికి మరియు తక్కువ నుండి మధ్యస్థ నొప్పులకు ఉపశమనం కోసం ఉపయోగిస్తారు."
+        },
+        "dose": {
+            "en": "650mg for adults.",
+            "hi": "वयस्कों के लिए 650mg।",
+            "te": "వయోజనులకు 650mg."
+        },
+        "age_group": {
+            "en": "Adult",
+            "hi": "वयस्क",
+            "te": "వయోజనులు"
+        },
+        "consumption_time": {
+            "en": "After food, as needed.",
+            "hi": "भोजन के बाद, आवश्यकता अनुसार।",
+            "te": "ఆహారం తిన్న తర్వాత, అవసరమైనప్పుడు."
+        },
+        "frequency": {
+            "en": "Up to 3 times a day",
+            "hi": "दिन में अधिकतम 3 बार",
+            "te": "రోజుకు గరిష్టంగా 3 సార్లు"
+        }
+    },
+    "Ranitidine": {
+        "purpose": {
+            "en": "Used to reduce stomach acid and treat heartburn.",
+            "hi": "पेट के एसिड और हार्टबर्न के इलाज के लिए उपयोग किया जाता है।",
+            "te": "అమ్ల ఉత్పత్తిని తగ్గించి హార్ట్బర్న్ చికిత్సకు ఉపయోగిస్తారు."
+        },
+        "dose": {
+            "en": "150mg twice daily or as prescribed.",
+            "hi": "150mg दिन में दो बार या डॉक्टर के निर्देश अनुसार।",
+            "te": "150mg రోజుకు రెండు సార్లు లేదా డాక్టర్ సూచన ప్రకారం."
+        },
+        "age_group": {
+            "en": "Adult",
+            "hi": "वयस्क",
+            "te": "వయోజనులు"
+        },
+        "consumption_time": {
+            "en": "Before meals.",
+            "hi": "भोजन से पहले।",
+            "te": "ఆహారం తినడానికి ముందు."
+        },
+        "frequency": {
+            "en": "2 times a day",
+            "hi": "दिन में 2 बार",
+            "te": "రోజుకు 2 సార్లు"
+        }
+    },
+    "Metformin": {
+        "purpose": {
+            "en": "Used to control blood sugar levels in type 2 diabetes.",
+            "hi": "प्रकार 2 मधुमेह में रक्त शर्करा के स्तर को नियंत्रित करने के लिए उपयोग किया जाता है।",
+            "te": "టైప్ 2 డయాబెటిస్‌లో షుగర్ స్థాయిని నియంత్రించడానికి ఉపయోగిస్తారు."
+        },
+        "dose": {
+            "en": "500mg to 1000mg as prescribed by doctor.",
+            "hi": "डॉक्टर के निर्देश अनुसार 500mg से 1000mg तक।",
+            "te": "డాక్టర్ సూచించిన విధంగా 500mg నుండి 1000mg వరకు."
+        },
+        "age_group": {
+            "en": "Adult",
+            "hi": "वयस्क",
+            "te": "వయోజనులు"
+        },
+        "consumption_time": {
+            "en": "With meals.",
+            "hi": "भोजन के साथ।",
+            "te": "ఆహారంతో."
+        },
+        "frequency": {
+            "en": "1-2 times a day",
+            "hi": "दिन में 1-2 बार",
+            "te": "రోజుకు 1-2 సార్లు"
+        }
+    }
+}
+]

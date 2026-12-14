@@ -1,0 +1,6 @@
+opencv-python
+pillow
+pytesseract
+gTTS
+playsound==1.2.2
+fuzzywuzzy
